@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>gnani.ai | Frontier AI Models and Agents for Enterprise</title>
+<!-- Inter Tight for headings, Inter for text (both SIL OFL) -->
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@200;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<script>var t="dark";try{t=localStorage.getItem("theme")||t}catch(e){}document.documentElement.dataset.theme=t</script>
+<svg hidden>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6zM9 12l2 2 4-4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3M12 15v2"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><path d="M5 6c0-1.7 3.1-3 7-3s7 1.3 7 3-3.1 3-7 3-7-1.3-7-3zM5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4.5a3.5 3.5 0 0 1 0 6.5M18 14.5c1.8.8 3 2.9 3 5.5"/></symbol>
+  <symbol id="i-log" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-7"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="bar">
+  <p class="announce inv">Introducing our latest Speech-to-text Model - Prisma v3.0. <a href="https://www.gnani.ai/resources/prisma-v3">Try it now →</a></p>
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="./" aria-label="gnani.ai home"><img data-asset="6a28e9711abd50da5dabc294_Layer_1.svg" alt="gnani" width="84" height="36"></a>
+    <ul class="menu">
+      <li><button aria-haspopup="true">Products</button><div class="drop"><a href="https://www.gnani.ai/plexus-early-access">Plexus</a><a href="https://www.gnani.ai/agents">Agents</a><a href="https://www.gnani.ai/assist">Assist</a><a href="https://www.gnani.ai/analytics">Analytics</a><a href="https://www.gnani.ai/biometrics">Biometrics</a><a href="https://www.gnani.ai/models">Explore models</a></div></li>
+      <li><button aria-haspopup="true">Enterprise</button><div class="drop"><a href="https://www.gnani.ai/industries/banking-and-lending">Banking</a><a href="https://www.gnani.ai/industries/insurance">Insurance</a><a href="https://www.gnani.ai/industries/healthcare">Healthcare</a><a href="https://www.gnani.ai/industries/education">Education</a><a href="https://www.gnani.ai/industries/automotive">Automotive</a><a href="https://www.gnani.ai/industries/consumer-durables">Consumer durables</a><a href="https://www.gnani.ai/enterprise">Enterprise Overview</a></div></li>
+      <li><button aria-haspopup="true">Developers</button><div class="drop"><a href="https://www.gnani.ai/speech-to-text-api">Speech to Text API</a><a href="https://www.gnani.ai/text-to-speech-api">Text to Speech API</a><a href="https://docs.gnani.ai/">API Documentation</a></div></li>
+      <li><button aria-haspopup="true">Research</button><div class="drop"><a href="https://www.gnani.ai/resources/research">White Papers</a><a href="https://www.gnani.ai/resources/blogs">Blogs</a><a href="https://www.gnani.ai/resources/glossary">Glossary</a></div></li>
+      <li><button aria-haspopup="true">Company</button><div class="drop"><a href="https://www.gnani.ai/about-us">About Us</a><a href="https://www.gnani.ai/newsroom">Newsroom</a><a href="https://www.gnani.ai/careers">Careers</a><a href="https://www.gnani.ai/partner-program">Partners</a></div></li>
+    </ul>
+    <div class="nav-right"><button class="theme" aria-label="Switch to day mode" aria-pressed="true">◐</button><a class="plain" href="https://app.gnani.ai/voice">Start Building</a><a class="btn primary" href="#demo">Book a Demo</a></div>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  </nav>
+</header>
+<div class="signal" aria-hidden="true"><i></i></div>
+
+<main id="main">
+
+<section class="hero" data-scrub="exit">
+  <canvas class="wave" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <h1><span class="ln"><span>The Frontier</span></span> <span class="ln"><span>AI Company</span></span></h1>
+    <div class="hero-foot">
+      <div>
+        <p class="lede">gnani.ai builds AI agents that sell, serve and collect on calls, chat and WhatsApp. They run on our own models, so your AI stays yours.</p>
+        <p class="cta-row"><a class="btn primary big" href="#demo">Book a Demo</a><a class="btn ghost big" href="https://app.gnani.ai/voice">Start Building</a></p>
+      </div>
+      <div class="live-wrap"><button class="pause" aria-label="Pause motion" aria-pressed="false">❚❚</button><div class="live hp t-violet"><p class="hp-top"><i class="dot"></i>Hear a real gnani.ai agent</p><div class="hp-main"><button type="button" class="hp-play pp" aria-label="Play"></button><div><b id="hp-title"></b><small id="hp-sub"></small></div></div><div class="hp-bar" aria-hidden="true"><i></i></div><div class="hp-chips" role="group" aria-label="Pick a language"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="trusted">
+  <h2 class="wrap reveal">Companies and partners we work with</h2>
+  <div class="marquee" id="row1"></div>
+  <div class="marquee back" id="row2"></div>
+</section>
+
+<section class="fit wrap">
+  <h2 class="reveal">Pick your use case and see which products fit</h2>
+  <div class="fit-grid reveal">
+    <div class="uses" role="group" aria-label="Use cases">
+      <button type="button" data-use="collections" aria-pressed="false">Collections</button>
+      <button type="button" data-use="customer-service" aria-pressed="false">Customer service</button>
+      <button type="button" data-use="lead-qualification" aria-pressed="false">Lead qualification</button>
+      <button type="button" data-use="renewals-retention" aria-pressed="false">Renewals and retention</button>
+      <button type="button" data-use="user-onboarding" aria-pressed="false">User onboarding</button>
+      <button type="button" data-use="feedback-surveys" aria-pressed="false">Feedback and surveys</button>
+      <button type="button" data-use="claims-service-requests" aria-pressed="false">Claims and service requests</button>
+    </div>
+    <div class="map" aria-live="polite">
+      <p class="map-use"><i class="dot"></i><span id="use-name"></span></p>
+      <ul class="prods">
+        <li class="t-cyan" data-p="agents"><b>Conversational agents</b><p></p></li>
+        <li class="t-violet" data-p="workforce"><b>Workforce agents</b><p></p></li>
+        <li class="t-peach" data-p="assist"><b>Assist</b><p></p></li>
+      </ul>
+      <p class="plex"><b>Plexus Agent Platform</b>Builds, runs and governs every agent</p>
+      <ul class="mods"><li class="t-cyan"><b>Prisma</b>hears the caller</li><li class="t-violet"><b>Evon</b>reasons and decides</li><li class="t-peach"><b>Timbre</b>speaks the reply</li><li class="t-warp"><b>Warp</b>speech to speech, beta</li></ul>
+      <p class="fit-cta"><a class="btn ghost" id="use-link" href="https://www.gnani.ai/use-cases/collections">See collections</a><a class="btn primary" href="#demo">Book a Demo</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="fields wrap">
+  <h2 class="reveal">What gnani.ai does in your industry</h2>
+  <p class="sub reveal">Four industries where gnani.ai agents are live with customers today.</p>
+  <article class="field t-violet" data-scrub>
+    <div class="pict reveal"><img data-asset="6a743803fe68d7affebcd3e7_Column-1.webp" alt="Bank employees talking at a branch desk" loading="lazy"></div>
+    <div class="reveal"><h3>Get EMIs paid on time without adding agents</h3><p class="where">Banking and lending</p><p>gnani.ai handles collections, onboarding and loan servicing from start to finish. It speaks to each borrower in their own language, on a call, on WhatsApp or in chat. Your team only gets the cases that need a person.</p>
+      <ul class="proof"><li><b>28%</b>more promises to pay</li><li><b>92%</b>first-call resolution, fully on-premise</li><li><b>64.8%</b>lower collection cost on gold loans</li><li><b>₹42 Cr</b>collected every month</li></ul>
+      <a class="btn primary" href="https://www.gnani.ai/industries/banking-and-lending">See banking and lending</a></div>
+  </article>
+  <article class="field t-peach" data-scrub>
+    <div class="pict reveal"><img data-asset="6a8475f65bc08a2b04c88448_metrimonu%20bg.avif" alt="A couple at home looking at a phone together" loading="lazy"></div>
+    <div class="reveal"><h3>Stop policies lapsing and keep claims moving</h3><p class="where">Insurance</p><p>The agents talk to policyholders on a call, on WhatsApp or in chat. They read the documents, check them against your rules and update your systems. Your people step in when a case needs them.</p>
+      <p class="result">The same renewal book now costs less than half as much to call.</p>
+      <a class="btn primary" href="https://www.gnani.ai/industries/insurance">See insurance</a></div>
+  </article>
+  <article class="field t-cyan" data-scrub>
+    <div class="pict reveal"><img data-asset="6a8473b1c95c7cc0934ebb8a_televox%20bg.avif" alt="A doctor reviewing a patient file with a colleague" loading="lazy"></div>
+    <div class="reveal"><h3>Book every appointment and answer every patient</h3><p class="where">Healthcare</p><p>Patients get a reply at any hour, in their own language. gnani.ai books the visit, sends the reminder, shares the report and checks in after discharge.</p>
+      <p class="result">Bookings, test status and report questions get answered on the first call.</p>
+      <a class="btn primary" href="https://www.gnani.ai/industries/healthcare">See healthcare</a></div>
+  </article>
+  <article class="field t-violet" data-scrub>
+    <div class="pict reveal"><img data-asset="6a8474dd89f91b72c2b1c46b_crompton%20bg.avif" alt="A young man at home on a phone call" loading="lazy"></div>
+    <div class="reveal"><h3>Clear the service queue and keep warranties renewed</h3><p class="where">Consumer durables</p><p>gnani.ai takes a service request from the first complaint to the technician visit, and on to the warranty renewal. Each customer is spoken to in their own language.</p>
+      <p class="result">Every service call lands in the CRM correctly, and nobody has to type it in.</p>
+      <a class="btn primary" href="https://www.gnani.ai/industries/consumer-durables">See consumer durables</a></div>
+  </article>
+</section>
+
+<section class="layers wrap">
+  <div class="layers-head">
+    <h2 class="reveal">Everything your AI runs on</h2>
+    <p class="reveal"><a class="btn primary" href="https://www.gnani.ai/enterprise">Explore the platform</a></p>
+  </div>
+  <div class="stack">
+    <article class="layer" style="--n:0">
+      <div><h3>Our own models</h3><p>We train our own speech and language models.</p><p>Your AI never depends on another company’s model.</p></div>
+      <ul class="fig minis" aria-hidden="true"><li class="t-violet"><b>Evon</b><span>Language model</span><div class="io"><div class="txt"><i></i><i></i><i></i></div><em>→</em><div class="tok"><i style="--w:2"></i><i></i><i style="--w:3"></i></div><em>→</em><span class="ok">✓</span></div></li><li class="t-cyan"><b>Prisma</b><span>Speech to text</span><div class="io"><div class="bars" data-n="12" data-seed="5"></div><em>→</em><div class="txt"><i></i><i></i><i></i></div></div></li><li class="t-peach"><b>Timbre</b><span>Text to speech</span><div class="io"><div class="txt"><i></i><i></i><i></i></div><em>→</em><div class="bars" data-n="12" data-seed="8"></div></div></li><li class="t-warp"><b>Warp</b><span>Speech to speech</span><div class="io"><div class="bars" data-n="12" data-seed="12"></div><em>→</em><div class="bars" data-n="12" data-seed="3"></div></div></li></ul>
+    </article>
+    <article class="layer" style="--n:1">
+      <div><h3>Tuned to your business</h3><p>We tune the models to your languages, your terms and your field.</p><p>They understand your customers the way your best people do.</p></div>
+      <div class="fig scripts" aria-hidden="true"><p><i>अ</i><i>ಕ</i><i>த</i><i>తె</i><i>বা</i><i>ગુ</i><i>മ</i><i>ਗ</i><i>A</i></p><ul><li><b>40+</b>languages, with code-mixed speech</li><li><b>14M+</b>hours of real telephony audio</li><li><b>8 kHz</b>noisy phone calls</li></ul></div>
+    </article>
+    <article class="layer" style="--n:2">
+      <div><h3>One platform for every agent</h3><p>Build each agent in the Agent Factory and run it on the Agentic Harness.</p><p>Then put it on the job in the Agent Workforce.</p></div>
+      <ol class="fig flowline" aria-hidden="true"><li style="--k:0"><b>Application received</b>Trigger</li><li style="--k:1"><b>Confirm details</b>Voice agent</li><li style="--k:2"><b>kyc.verify · bureau.check</b>Tool</li><li style="--k:3"><b>Income in policy band?</b>Decision</li></ol>
+    </article>
+    <article class="layer" style="--n:3">
+      <div><h3>Runs where you need it</h3><p>We deploy in our cloud, in yours, or fully air-gapped.</p><p>Your data stays where you put it.</p></div>
+      <div class="fig rings" aria-hidden="true"><div><span>gnani.ai cloud</span><div><span>Your private cloud</span><div><span>On-premise</span><div><span>Air-gapped</span><i class="dot"></i></div></div></div></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="models">
+  <div class="wrap models-head">
+    <h2 class="reveal">Four models, all built by us</h2>
+    <p class="reveal">We benchmark them against the world’s leading models. They already run live conversations for 250+ enterprises.</p>
+  </div>
+
+  <article class="chapter t-cyan" data-scrub="pin">
+    <div class="stage wrap">
+      <div class="copy">
+        <h3>Prisma</h3>
+        <p class="kind">Speech to text</p>
+        <p class="claim">Hears every call the way it was spoken</p>
+        <p>Prisma is built for real phone calls. It covers 10 languages and follows callers who switch language mid-sentence. You choose the transcript format and tell it which terms matter to your business.</p>
+        <dl><div><dt>language detection accuracy</dt><dd>98%</dd></div><div><dt>of your key terms caught</dt><dd>90%</dd></div><div><dt>native telephony audio</dt><dd>8 kHz</dd></div></dl>
+        <a class="btn ghost" href="https://www.gnani.ai/resources/prisma-v3">Explore Prisma</a>
+      </div>
+      <div class="demo" role="img" aria-label="A live appliance support call being transcribed, with the key terms Crompton and Solarium caught">
+        <header><b>Live call · Appliance support</b><span><i class="dot"></i>Transcribing</span></header>
+        <div class="bars scrub" data-n="72" data-seed="3"></div>
+        <ol class="talk">
+          <li class="s" style="--at:.08"><p>Hello, my <mark>Crompton</mark> water heater stopped working.</p><small>Caller · English · Keyterm: Crompton</small></li>
+          <li class="s agent" style="--at:.3"><p>Sorry to hear that. Can you share the model number?</p><small>Agent · English</small></li>
+          <li class="s" style="--at:.52"><p>Yes, the model is <mark>Solarium</mark> 25 litre.</p><small>Caller · English · Keyterm: Solarium</small></li>
+          <li class="s agent" style="--at:.74"><p>Thank you. Your warranty is valid until <mark>March 2027</mark>.</p><small>Agent · English · Numbers formatted</small></li>
+        </ol>
+      </div>
+    </div>
+  </article>
+
+  <article class="chapter t-violet" data-scrub="pin">
+    <div class="stage wrap">
+      <div class="copy">
+        <h3>Evon</h3>
+        <p class="kind">Language model</p>
+        <p class="claim">Reasons through the task, then acts</p>
+        <p>Evon is a Mamba2-Transformer hybrid MoE model. It does the work of a large model at the serving cost of a single node, and it runs fully inside your own network.</p>
+        <dl><div><dt>on MILU, ahead of a 105B model</dt><dd>78.7</dd></div><div><dt>fewer tokens per word, on average</dt><dd>20%</dd></div><div><dt>languages, open weights</dt><dd>11</dd></div></dl>
+        <a class="btn ghost" href="https://www.gnani.ai/resources/introducing-evon-v3-3-large-language-model">Explore Evon</a>
+      </div>
+      <div class="demo" role="img" aria-label="Evon checks a $5,000 loan request against 5 policy checks and pre-approves it">
+        <header><b>evon-v3.3 · Loan pre-approval</b><span><i class="dot"></i>Reasoning</span></header>
+        <p class="ask s" style="--at:.04">I need a personal loan of $5,000.<small>Customer request</small></p>
+        <ul class="checks">
+          <li class="s" style="--at:.18"><span>KYC verified</span><b>SSN / TIN</b></li>
+          <li class="s" style="--at:.3"><span>Credit score</span><b>762</b></li>
+          <li class="s" style="--at:.42"><span>Income vs repayments</span><b>Repayments 28% of income</b></li>
+          <li class="s" style="--at:.54"><span>Existing loans</span><b>1 active, on time</b></li>
+          <li class="s" style="--at:.66"><span>Fraud signals</span><b>None found</b></li>
+        </ul>
+        <p class="verdict s" style="--at:.82">Pre-approved · $5,000<small>All 5 policy checks passed · sent to core banking</small></p>
+      </div>
+    </div>
+  </article>
+
+  <article class="chapter t-peach" data-scrub="pin">
+    <div class="stage wrap">
+      <div class="copy">
+        <h3>Timbre</h3>
+        <p class="kind">Text to speech</p>
+        <p class="claim">Says each line with the right emotion</p>
+        <p>Timbre speaks 10 languages. You direct it line by line with audio tags, from a warm welcome to a calm close.</p>
+        <dl><div><dt>to first audio</dt><dd>&lt;200ms</dd></div><div><dt>voices in all 10 languages</dt><dd>13</dd></div><div><dt>MOS speech quality</dt><dd>4.23</dd></div></dl>
+        <a class="btn ghost" href="https://www.gnani.ai/resources/timbre-v3">Explore Timbre</a>
+      </div>
+      <div class="demo" role="img" aria-label="A script with audio tags for excited, pauses, slow and laugh, played in the voice Avinash">
+        <header><b>Script · Voice: Avinash</b><span><i class="dot"></i>Playing</span></header>
+        <p class="script"><span class="w" style="--at:.04">Hi Sarah,</span> <code class="w" style="--at:.1">&lt;excited&gt;</code> <span class="w" style="--at:.14">your claim is approved!</span> <code class="w" style="--at:.32">&lt;pauses&gt;</code> <span class="w" style="--at:.42">The payment reaches you</span> <code class="w" style="--at:.52">&lt;slow&gt;</code> <span class="w" style="--at:.56">in three working days.</span> <code class="w" style="--at:.76">&lt;laugh&gt;</code> <span class="w" style="--at:.82">Enjoy the new car.</span></p>
+        <div class="bars scrub tall" data-n="84" data-seed="11" data-ranges="0-.32,.42-.74,.78-.84,.87-.92,.95-1"></div>
+        <p class="tags"><span>excited</span><span>pauses</span><span>slow</span><span>laugh</span></p>
+        <footer>Speed 1.0x · Output 48 kHz · wav · Tags 13 available</footer>
+      </div>
+    </div>
+  </article>
+
+  <article class="chapter t-warp" data-scrub="pin">
+    <div class="stage wrap">
+      <div class="copy">
+        <h3>Warp</h3>
+        <p class="kind">Speech to speech · beta</p>
+        <p class="claim">Speech in, speech out, with no text step between</p>
+        <p>Warp listens while it speaks and handles interruptions as they happen. No text step slows the conversation down.</p>
+        <dl><div><dt>response time</dt><dd>&lt;200ms</dd></div><div><dt>less GPU to run</dt><dd>60%</dd></div><div><dt>hours of speech in training</dt><dd>14M+</dd></div></dl>
+        <a class="btn ghost" href="https://www.gnani.ai/models">Explore Warp</a>
+      </div>
+      <div class="demo" role="img" aria-label="An insurance renewal call where the caller interrupts and Warp adapts mid-sentence">
+        <header><b>Live call · Insurance renewal</b><span><i class="dot"></i>Listening</span></header>
+        <div class="lanes"><span>Warp</span><div class="bars scrub" data-n="64" data-seed="5" data-ranges="0-.2,.32-.55,.74-1"></div><span>Caller</span><div class="bars scrub t-peach" data-n="64" data-seed="9" data-ranges=".17-.32,.56-.7"></div></div>
+        <ol class="talk">
+          <li class="s agent" style="--at:.04"><p>Your policy renews on the 14th. Shall I share the premium...</p><small>Warp</small></li>
+          <li class="s" style="--at:.2"><p>Wait, can I change the beneficiary first?</p><small>Caller · interrupts</small></li>
+          <li class="s agent" style="--at:.36"><p>Of course. Who would you like to add as the beneficiary?</p><small>Warp · adapts mid-sentence</small></li>
+          <li class="s" style="--at:.56"><p>My wife, Sarah Miller.</p><small>Caller</small></li>
+          <li class="s agent" style="--at:.74"><p>Done. Sarah Miller is now your beneficiary. Shall we continue with the renewal?</p><small>Warp</small></li>
+        </ol>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section class="hear wrap">
+  <h2 class="reveal">Hear Timbre speak</h2>
+  <p class="reveal">85 real samples from gnani.ai: use cases, all 13 voices, audio tags, language switching and creator work.</p>
+  <div class="tabs reveal" role="group" aria-label="Sample groups"></div>
+  <ul class="clips"></ul>
+</section>
+
+<section class="lab wrap" data-scrub>
+  <h2 class="reveal">Researched, trained and shipped by our own team</h2>
+  <div class="bento">
+    <article class="tile wide reveal">
+      <p class="big"><span data-count="14">0</span>M+</p>
+      <h3>Hours of real-world audio</h3>
+      <p>We collected this audio through our own programme. Our research team runs every stage, from continued pre-training to fine-tuning and reinforcement learning.</p>
+      <div class="versus" aria-hidden="true"><div style="--w:100%"><b>gnani.ai</b><span>14M hrs</span></div><div style="--w:7.2%"><b>Industry typical</b><span>~ 1M hrs</span></div></div>
+    </article>
+    <article class="tile reveal"><div class="pic dots" aria-hidden="true"></div><p class="big"><span data-count="2">0</span>T+</p><h3>Tokens of continued pre-training</h3><p>We continued pre-training on 2T+ tokens, then did the fine-tuning and reinforcement learning ourselves.</p></article>
+    <article class="tile reveal"><div class="pic people" aria-hidden="true"></div><p class="big"><span data-count="250">0</span>+</p><h3>AI experts</h3><p>Researchers and engineers who take every model from data to production.</p></article>
+    <article class="tile wide reveal"><div class="pic series" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><p class="big"><span data-count="5">0</span></p><h3>Model series</h3><p>Language, speech-to-text, text-to-speech and speech-to-speech models. We researched, trained and shipped each one.</p></article>
+  </div>
+</section>
+
+<section class="plexus">
+  <div class="wrap plexus-head">
+    <h2 class="reveal">Build, run and govern every agent in one place</h2>
+    <p class="reveal">This is the Plexus Agent Platform. Every agent gets memory, guardrails and evaluations, and every conversation leaves an audit trail.</p>
+  </div>
+  <div class="wrap scrolly">
+    <div class="console" data-view="0" role="img" aria-label="The Gnani Agents console, shown with sample data for Acme Bank: rules, a loan onboarding workflow, and the live workforce">
+      <aside><b>Gnani Agents</b><span>Home</span><span>Agents</span><span>Knowledge Base</span><span class="on">Workforce</span><hr><span>Phone Numbers</span><span>Conversational Logs</span><hr><span>Integrations</span><span>Voice Library</span><span>Audit Logs</span><p>Acme Bank<small>Enterprise</small></p></aside>
+      <div class="views">
+        <div class="view"><p class="cap"><b>1 of 3 · Agentic Harness</b>The rules every agent must follow. A lit switch means the rule is on.</p>
+          <header><b>Agents › Loan onboarding agent › Rules</b></header>
+          <ul class="rules">
+            <li><b>Rules before models</b><p>Income inside the policy band is approved by rule. The LLM is called only for exceptions.</p></li>
+            <li><b>PII redaction</b><p>National IDs, tax IDs, and card numbers masked live in transcripts and logs.</p></li>
+            <li><b>Compliance script</b><p>Read the regulator-mandated disclosure before any loan offer.</p></li>
+            <li><b>Human handoff</b><p>Escalate to a human agent when confidence drops below 0.7 or the customer asks.</p></li>
+            <li><b>Access control</b><p>Only the risk team can edit approval thresholds. Every change is audit logged.</p></li>
+          </ul>
+        </div>
+        <div class="view"><p class="cap"><b>2 of 3 · Agent Factory</b>A loan onboarding agent, built step by step. Each box is one step it takes.</p>
+          <header><b>Agents › Loan onboarding agent › Workflow</b></header>
+          <p class="meta">Loan onboarding · Banking from 1,000+ workflows<small>Evon · Prisma · Timbre self-hosted</small></p>
+          <ol class="nodes">
+            <li><b>Application received</b><small>Trigger · LOS</small></li>
+            <li><b>Confirm details</b><small>Voice agent · WA</small></li>
+            <li><b>kyc.verify · bureau.check</b><small>Tool · CB</small></li>
+            <li class="fork"><b>Income in policy band?</b><small>Decision</small></li>
+            <li class="yes"><b>Open account</b><small>Yes · CBS, then update CRM · SF</small></li>
+            <li class="no"><b>Hand off to a loan officer</b><small>No</small></li>
+          </ol>
+        </div>
+        <div class="view"><p class="cap"><b>3 of 3 · Agent Workforce</b>Every live agent and this week’s results, with sample data for a demo bank.</p>
+          <header><b>Workforce</b><span class="chip"><i class="dot"></i>12 agents live</span></header>
+          <ul class="kpis">
+            <li><b>25.7k</b>Conversations<small>↑ 18% this week</small></li>
+            <li><b>81%</b>Resolved by AI<small>↑ 6 pts</small></li>
+            <li><b>$0.025</b>Cost per conversation<small>↓ 64% vs LLM-only</small></li>
+            <li><b>150+</b>Systems connected<small>CRM, core banking, LOS</small></li>
+          </ul>
+          <ul class="outcomes">
+            <li style="--w:68%"><span>Collections · Payment reminders</span><b>68% promise to pay</b></li>
+            <li style="--w:91%"><span>KYC · Re-verification</span><b>91% completed</b></li>
+            <li style="--w:82%"><span>Service · Inbound support</span><b>82% resolved</b></li>
+            <li style="--w:58%"><span>Underwriting · Document checks</span><b>2,310 checked</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="steps">
+      <article class="step"><h3>Agentic Harness</h3><p>The runtime every agent runs on. It supplies memory, tools, guardrails and evaluations.</p></article>
+      <article class="step"><h3>Agent Factory</h3><p>Builds and tests every agent before it meets a customer.</p><p class="fact">Building and testing an agent takes under a week, down from about 6 weeks. You start from 1,000+ ready workflows and 150+ enterprise integrations.</p></article>
+      <article class="step"><h3>Agent Workforce</h3><p>Puts agents on the job across the front and back office.</p><p><a class="btn primary" href="https://www.gnani.ai/plexus-early-access">Explore Plexus</a></p></article>
+    </div>
+  </div>
+</section>
+
+<section class="plug wrap">
+  <div><h2 class="reveal">Works with the tools you already use</h2><p class="reveal">gnani.ai connects to your CRM, contact-centre software, telephony and other enterprise tools in one click. You don’t need a developer.</p><p class="reveal"><a class="btn primary" href="#demo">Book a Demo</a></p></div>
+  <ul class="tools reveal"><li>Telephony &amp; SMS</li><li>CRM</li><li>Email &amp; Chatbots</li><li>ERP</li><li>Payment Gateways</li><li>150+ enterprise integrations</li></ul>
+</section>
+
+<section class="solve wrap">
+  <h2 class="reveal">The problems this solves</h2>
+  <div class="bento2">
+    <article class="tile t-cyan w8 tall reveal"><h3>Callers switch languages in the middle of a sentence</h3><div class="bars" data-n="70" data-seed="4" aria-hidden="true"></div><p class="langs" aria-hidden="true"><span>English</span><span>हिन्दी</span><span>English</span></p><p class="stat">98%<small>language detection accuracy</small></p><div class="fix"><b>Prisma, speech to text</b><p>Prisma follows them. It covers 10 languages, catches 90% of your key terms and reads noisy 8 kHz phone audio as it is.</p></div></article>
+    <article class="tile t-violet reveal"><h3>Customers interrupt</h3><div class="fix"><b>Warp, speech to speech</b><p>Warp listens while it speaks and adapts mid-sentence. Its response time is under 200ms.</p></div></article>
+    <article class="tile t-peach reveal"><h3>A new agent takes about 6 weeks to launch</h3><div class="fix"><b>Agent Factory</b><p>Build and test one in under a week, starting from 1,000+ ready workflows.</p></div></article>
+    <article class="tile t-violet w5 reveal"><h3>Your data cannot leave your walls</h3><div class="fix"><b>Deployment</b><p>Run gnani.ai in our cloud, your private cloud, on-premise or fully air-gapped. In every mode, no request goes to an outside model API.</p></div></article>
+    <article class="tile t-cyan w7 reveal"><h3>LLM bills grow with every call</h3><p class="stat">About 1/3<small>of the LLM inference spend</small></p><div class="fix"><b>Rules, caching and tuned serving</b><p>Fixed rules handle the routine steps and repeated responses come from cache.</p></div></article>
+    <article class="tile t-peach w7 reveal"><h3>Customers repeat themselves after a handoff</h3><div class="fix"><b>Agents</b><p>The agent hands a complex case to your team with the full conversation attached.</p></div></article>
+    <article class="tile t-violet w5 reveal"><h3>Card and ID numbers end up in transcripts</h3><p class="mask" aria-hidden="true">•••-••-6789</p><div class="fix"><b>Live PII redaction</b><p>Numbers are masked as they are spoken, in transcripts and in logs.</p></div></article>
+  </div>
+</section>
+
+<section class="scale inv">
+  <div class="wrap">
+    <h2 class="reveal">In production, every day</h2>
+    <ul class="nums">
+      <li class="reveal t-cyan"><svg aria-hidden="true"><use href="#i-chat"/></svg><b><span data-count="40">0</span>M+</b><span>Conversations every day</span></li>
+      <li class="reveal t-violet"><svg aria-hidden="true"><use href="#i-phone"/></svg><b><span data-count="45">0</span>K+</b><span>Concurrent calls at peak</span></li>
+      <li class="reveal t-peach"><svg aria-hidden="true"><use href="#i-building"/></svg><b><span data-count="250">0</span>+</b><span>Enterprises in production</span></li>
+      <li class="reveal t-violet"><svg aria-hidden="true"><use href="#i-chart"/></svg><b>$<span data-count="12">0</span>B+</b><span>Revenue influenced</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="voices">
+  <div class="wrap voices-head"><h2 class="reveal">Hear how Enterprise AI is being redefined</h2><p class="arrows"><button data-dir="-1" aria-label="Previous story">←</button><button data-dir="1" aria-label="Next story">→</button></p></div>
+  <div class="track" tabindex="0" aria-label="Customer stories">
+    <figure><div class="shot"><p class="hl">₹25 Cr<small>revenue from 29,000 interested customers</small></p><img class="mark" data-asset="6a736f084c6e697e3c5f9013_Frame%20123.webp" alt="Tata Motors" loading="lazy"></div><div><blockquote>“We were able to call over 360,000 potential customers in our database within a few months and the results were really good. We were able to generate 29,000 interested customers through Gnani AI's Omni Channel Voice AI platform that helped us generate a revenue of ₹25 Cr.”</blockquote><figcaption>Nupur Mondal<span>Sr. Manager, Digital Transformation</span></figcaption></div></figure>
+    <figure><div class="shot"><p class="hl">85%+<small>connect rate after each transaction</small></p><img class="mark" data-asset="6a74378bd98f53bd0e5f3fd1_Frame%20125.webp" alt="EarlySalary" loading="lazy"></div><div><blockquote>“After launching India's first salary card, we chose Gnani's Voice AI to engage customers post-transaction. Almost immediately, we noticed the humane tone of the AI - seamlessly handling queries and achieving a connect rate of over 85%. We look forward to scaling our AI journey with Gnani AI.”</blockquote><figcaption>Farooq Patel<span>Head - CX and Sales</span></figcaption></div></figure>
+    <figure><div class="shot"><img class="photo" data-asset="6a8473b1c95c7cc0934ebb8a_televox%20bg.avif" alt="" loading="lazy"><img class="mark" data-asset="6a8473152c6bd73dd3488fe2_televox.webp" alt="TeleVox" loading="lazy"></div><div><blockquote>“With 30 years in healthcare and pharma and a 10,000+ customer base, TeleVox takes platform decisions very seriously. We evaluated multiple players before choosing Gnani AI for building our omnichannel Voice Assistant. Their frontier models, ease of integration, and customer support have simply stood out.”</blockquote><figcaption>Kamal Anand<span>Chief Product Officer</span></figcaption></div></figure>
+    <figure><div class="shot"><img class="photo" data-asset="6a8475f65bc08a2b04c88448_metrimonu%20bg.avif" alt="" loading="lazy"><img class="mark" data-asset="6a8475b3464610eacd07892c_matrimony.webp" alt="matrimony.com" loading="lazy"></div><div><blockquote>“Two years in, Gnani AI continues to impress at every stage of its evolution. Their models handle Indic language coverage and natural nuances exceptionally well, and we're now leveraging their end-to-end Voice AI across multiple business use cases. This is a partnership that will accelerate our business in the years to come.”</blockquote><figcaption>Selvendran S<span>Associate General Manager</span></figcaption></div></figure>
+    <figure><div class="shot"><img class="photo" data-asset="6a8474dd89f91b72c2b1c46b_crompton%20bg.avif" alt="" loading="lazy"><img class="mark" data-asset="6a84745e64242ab9c8e7ec28_crompton.webp" alt="Crompton" loading="lazy"></div><div><blockquote>“We chose Gnani because they built their Voice AI stack for the real scenarios. Their speech and language models are built in-house, and that technical depth shows up in production. The results on our inbound customer support use case have been very promising and we are looking to expand further.”</blockquote><figcaption>Akhil Duggal<span>Head of Digital Transformation</span></figcaption></div></figure>
+    <figure><div class="shot"><img class="photo" data-asset="6a743803fe68d7affebcd3e7_Column-1.webp" alt="" loading="lazy"><img class="mark" data-asset="6a8473f2d23b6e8a8a018134_equitas.webp" alt="Equitas Small Finance Bank" loading="lazy"></div><div><blockquote>“Gnani AI stands out because of its human-like Voice Agents and low latency - unmatched when it comes to real world calling conditions. It's a great fit for the custom workflows that a small finance bank like ours would require for various use cases across multiple business lines. Looking forward to what’s ahead with Gnani AI.”</blockquote><figcaption>Smitha Kumar<span>Head - Customer Experience</span></figcaption></div></figure>
+    <figure><div class="shot"><p class="hl">5 of 6<small>awards for the contact centre work, including Best AI Bank</small></p><img class="mark" data-asset="6a743752a39fcd4ef14c4f30_Frame%20123.webp" alt="Bank of Baroda" loading="lazy"></div><div><blockquote>“Gnani AI's customer centricity is second to none. Their Voice Agents and Biometrics were production-ready and the models delivered. The results in just 6 months prove it: strong cost savings, higher customer satisfaction, and the Best AI Bank award - with five of the six awards for our contact center transformation with Gnani AI.”</blockquote><figcaption>Vipin Bhatt<span>Assistant General Manager</span></figcaption></div></figure>
+  </div>
+</section>
+
+<section class="watch wrap t-violet">
+  <h2 class="reveal">Watch gnani.ai on film</h2>
+  <ul class="films reveal">
+    <li><a class="film" href="https://www.youtube.com/watch?v=5ZOZecT9WSk" target="_blank" rel="noopener"><span class="poster"><img src="assets/video/yt-5ZOZecT9WSk.jpg" alt="" loading="lazy"><i class="pp" aria-hidden="true"></i></span><b>Gnani Artha: The Next Frontier of Sovereign AI</b><small>YouTube</small></a></li>
+    <li><a class="film" href="https://www.youtube.com/watch?v=Iyq-ez0mS5A" target="_blank" rel="noopener"><span class="poster"><img src="assets/video/yt-Iyq-ez0mS5A.jpg" alt="" loading="lazy"><i class="pp" aria-hidden="true"></i></span><b>Vice President’s address at the launch of Gnani Artha, 28 August 2026</b><small>Sansad TV on YouTube</small></a></li>
+    <li><a class="film" href="https://www.youtube.com/watch?v=YE2zFz3hDq8" target="_blank" rel="noopener"><span class="poster"><img src="assets/video/yt-YE2zFz3hDq8.jpg" alt="" loading="lazy"><i class="pp" aria-hidden="true"></i></span><b>Reimagining Enterprise Workflows: Hexaware and Gnani AI partner for the future of voice</b><small>YouTube</small></a></li>
+  </ul>
+  <div class="reel reveal" aria-hidden="true">
+    <video src="assets/video/ascii-17.mp4" poster="assets/video/ascii-17-frame.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <video src="assets/video/sky.mp4" poster="assets/video/sky-frame.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <video src="assets/video/ascii-13.mp4" poster="assets/video/ascii-13-frame.jpg" autoplay muted loop playsinline preload="metadata"></video>
+  </div>
+</section>
+
+<section class="secure wrap" data-scrub>
+  <div>
+    <h2 class="reveal">Your data, your standards</h2>
+    <p class="reveal">We secure every deployment and every conversation to the standard you ask for.</p>
+    <ul class="seals reveal"><li><img class="lw" src="assets/logo-soc2-white.png" alt="AICPA SOC 2 Type II certified" width="572" height="240" loading="lazy"><img class="lc" src="assets/logo-soc2-color.png" alt="AICPA SOC 2 Type II certified" width="572" height="240" loading="lazy"></li><li><img class="lw" src="assets/logo-iso-white.png" alt="ISO 27001" width="240" height="240" loading="lazy"><img class="lc" src="assets/logo-iso-color.png" alt="ISO 27001" width="240" height="240" loading="lazy"></li><li><img class="lw" src="assets/logo-hipaa-white.png" alt="HIPAA compliant" width="441" height="240" loading="lazy"><img class="lc" src="assets/logo-hipaa-color.png" alt="HIPAA compliant" width="441" height="240" loading="lazy"></li><li><img class="lw" src="assets/logo-gdpr-white.png" alt="EU GDPR compliant" width="718" height="240" loading="lazy"><img class="lc" src="assets/logo-gdpr-color.png" alt="EU GDPR compliant" width="718" height="240" loading="lazy"></li></ul>
+    <p class="reveal small">We are also PCI DSS compliant, and built for DPDP and regional data residency rules. You can deploy in the cloud, in a private cloud, on-premise or air-gapped.</p>
+  </div>
+  <div class="vault inv reveal" role="img" aria-label="A caller's SSN and card number are masked live, and a threshold edit is written to the audit trail">
+    <p class="redact">My SSN is <mark class="s" style="--at:.3">•••-••-6789</mark> and card ends <mark class="s" style="--at:.42">••••4421</mark><small>PII redacted live. Masked in transcripts and logs.</small></p>
+    <ul class="specs"><li class="s" style="--at:.36"><svg aria-hidden="true"><use href="#i-lock"/></svg><span><b>TLS 1.2+</b>Encrypted in transit</span></li><li class="s" style="--at:.42"><svg aria-hidden="true"><use href="#i-db"/></svg><span><b>AES-256</b>Encrypted at rest</span></li><li class="s" style="--at:.48"><svg aria-hidden="true"><use href="#i-users"/></svg><span><b>Role-based</b>Access by team and role</span></li><li class="s" style="--at:.54"><svg aria-hidden="true"><use href="#i-log"/></svg><span><b>Full audit trail</b>On every interaction</span></li></ul>
+    <p class="audit s" style="--at:.6">Approval threshold edited<small>10:42 · By Risk team · Logged</small></p>
+  </div>
+</section>
+
+<section class="faq wrap">
+  <div><h2 class="reveal">FAQs</h2><p class="reveal">What enterprises ask us before they go live.</p></div>
+  <div class="qa">
+    <details open><summary>What does gnani.ai do?</summary><p>gnani.ai builds its own speech and language models, and the enterprise AI agents that run on them. Enterprises use them to automate customer conversations, back-office work and analytics across voice, chat and WhatsApp.</p></details>
+    <details><summary>Why is gnani.ai called a frontier AI company?</summary><p>Because we train our own models: Evon for language, Warp for speech to speech, Prisma for speech to text and Timbre for text to speech. The platform, the agents and the deployment stack are ours too. Nothing in the system depends on an outside model provider.</p></details>
+    <details><summary>Can gnani.ai run on our own infrastructure?</summary><p>Yes. You can run gnani.ai in gnani.ai cloud, in your private cloud, on-premise in your data centre, or fully air-gapped. In every mode, no request goes to an outside model API.</p></details>
+    <details><summary>How long does it take to launch an agent?</summary><p>Most teams build and test an agent in under a week. You start from 1,000+ ready workflows and connect your systems through 150+ enterprise integrations.</p></details>
+    <details><summary>Which languages does gnani.ai support?</summary><p>gnani.ai supports 40+ languages and handles code-mixed speech, where callers switch languages mid-sentence. Its speech models are trained on 14M+ hours of real telephony audio, so they work on noisy 8 kHz calls.</p></details>
+    <details><summary>Which industries use gnani.ai?</summary><p>Banks, lenders, insurers, healthcare providers, telecom companies, and government bodies run gnani.ai in production for collections, onboarding, KYC, support, and more.</p></details>
+    <details><summary>How does gnani.ai keep data secure?</summary><p>gnani.ai is SOC 2 Type II and ISO 27001 certified, PCI DSS compliant, and built for GDPR, HIPAA, DPDP, and regional data residency requirements. Data is encrypted with TLS 1.2+ in transit and AES-256 at rest, PII is redacted live, access is role-based, and every interaction leaves a full audit trail.</p></details>
+    <details><summary>Can developers use the models directly?</summary><p>Yes. Every model is available through the gnani.ai API, with SDKs and docs to get your first call running in minutes.</p></details>
+  </div>
+</section>
+
+<section class="build inv">
+  <canvas class="wave" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2 class="reveal">Build on what we run on</h2>
+    <p class="lede reveal">The models behind our enterprise agents are open to you through an API.</p>
+    <p class="cta-row reveal"><a class="btn primary big" href="https://app.gnani.ai/voice">Get an API key</a><a class="btn ghost big" href="https://docs.gnani.ai/">Explore docs</a></p>
+  </div>
+</section>
+<section class="lead" id="demo">
+  <div class="wrap lead-in">
+    <div>
+      <h2 class="reveal">See gnani.ai in production</h2>
+      <p class="lede reveal">We build our AI models in house. 250+ enterprises run them, in the cloud or on-premise.</p>
+      <ul class="lead-stats reveal"><li><b>40M+</b>Conversations a day</li><li><b>$12B+</b>Revenue influenced</li><li><b>60%</b>OpEx savings</li><li><b>45K+</b>Concurrent calls at peak</li></ul>
+    </div>
+    <form class="form reveal" id="demo-form">
+      <h3>Book a 30-minute demo</h3>
+      <div class="row"><label for="first_name">First Name<input id="first_name" name="first_name" autocomplete="given-name" required></label><label for="last_name">Last Name<input id="last_name" name="last_name" autocomplete="family-name" required></label></div>
+      <label for="email">Business Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+      <label for="phone">Phone Number<input id="phone" name="phone_number" type="tel" autocomplete="tel" placeholder="81234 56789" required></label>
+      <label class="check" for="consent"><input id="consent" name="marketing_consent" type="checkbox">I agree to receive product and service updates from gnani.ai and its partners by email, phone and post. I can unsubscribe anytime.</label>
+      <button class="btn primary big" type="submit">Submit</button>
+      <p class="note" id="form-note" role="status"></p>
+      <small>By submitting you agree to our <a href="https://www.gnani.ai/legal/eula">Terms &amp; Conditions</a> and <a href="https://www.gnani.ai/legal/privacy">Privacy Policy</a></small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="inv">
+  <div class="wrap foot">
+    <div class="creed">
+      <p>Jñāna: the Sanskrit root of deep knowing. Not information processed. Understanding, possessed. The one who held it was called Gyaani. The Knowing One.</p>
+      <p>We are gnani.ai (gyaa·ni). We build intelligence that listens - truly, deeply, and without exception - in every language, every environment, for every person on earth.</p>
+    </div>
+    <div><b>Products</b><a href="https://www.gnani.ai/plexus-early-access">Plexus</a><a href="https://www.gnani.ai/agents">Agents</a><a href="https://www.gnani.ai/assist">Assist</a><a href="https://www.gnani.ai/analytics">Analytics</a></div>
+    <div><b>Models</b><a href="https://www.gnani.ai/resources/introducing-evon-v3-3-large-language-model">Gnani Evon</a><a href="https://www.gnani.ai/resources/prisma-v3">Gnani Prisma</a><a href="https://www.gnani.ai/resources/timbre-v3">Gnani Timbre</a></div>
+    <div><b>Developers</b><a href="https://www.gnani.ai/speech-to-text-api">Speech to Text API</a><a href="https://www.gnani.ai/text-to-speech-api">Text to Speech API</a><a href="https://docs.gnani.ai/">API Documentation</a></div>
+    <div><b>Resources</b><a href="https://www.gnani.ai/resources/research">White Papers</a><a href="https://www.gnani.ai/resources/blogs">Blogs</a><a href="https://www.gnani.ai/resources/glossary">Glossary</a><a href="https://www.gnani.ai/customer-stories">Customer Stories</a></div>
+    <div><b>Company</b><a href="https://www.gnani.ai/about-us">About Us</a><a href="https://www.gnani.ai/newsroom">Newsroom</a><a href="https://www.gnani.ai/careers">Careers</a><a href="https://www.gnani.ai/partner-program">Partners</a></div>
+  </div>
+  <p class="wordmark reveal"><svg viewBox="0 0 2130 685" role="img" aria-label="gnani.ai"><image data-asset="6a28e9711abd50da5dabc294_Layer_1.svg" width="1600" height="685"/><text x="1606" y="481" font-size="540">.ai</text></svg></p>
+  <div class="wrap legal"><span>© 2026 gnani.ai. All rights reserved.</span><a href="https://www.gnani.ai/legal/privacy">Privacy</a><a href="https://www.gnani.ai/legal/eula">Terms</a>
+    <span class="social"><a href="https://www.linkedin.com/company/gnani-ai/">LinkedIn</a><a href="https://x.com/GnaniAi">X</a><a href="https://www.youtube.com/@GnaniAI">YouTube</a><a href="https://www.instagram.com/gnani.ai/">Instagram</a><a href="https://github.com/gnani-ai">GitHub</a><a href="https://discord.gg/aECcvtABpq">Discord</a></span></div>
+</footer>
+<p class="concept inv">Design concept for gnani.ai. Not the live site.</p>
+<script>window.GNANI_DATA = {"6a2818b10ed88bdc123bdd26_Frame%201261161777.webp": "img/6a2818b10ed88bdc123bdd26_Frame-1261161777.webp", "6a2818b128bf91f09504a3dd_Frame%201261161784.webp": "img/6a2818b128bf91f09504a3dd_Frame-1261161784.webp", "6a2818b1296c2070612a5b31_Frame%201261161779.webp": "img/6a2818b1296c2070612a5b31_Frame-1261161779.webp", "6a2818b12e1575c59c1e94bc_Frame%201261161778.webp": "img/6a2818b12e1575c59c1e94bc_Frame-1261161778.webp", "6a2818b15a5c26998560d28a_Frame%201261161786.webp": "img/6a2818b15a5c26998560d28a_Frame-1261161786.webp", "6a2818b15a9c8bbbb0866418_Frame%201261161774.webp": "img/6a2818b15a9c8bbbb0866418_Frame-1261161774.webp", "6a2818b15bbe979127a9a6ee_Frame%201261161785.webp": "img/6a2818b15bbe979127a9a6ee_Frame-1261161785.webp", "6a2818b16e173e3721822e08_Frame%201261161780.webp": "img/6a2818b16e173e3721822e08_Frame-1261161780.webp", "6a2818b18c56ddbad80a2936_Frame%201261161782.webp": "img/6a2818b18c56ddbad80a2936_Frame-1261161782.webp", "6a2818b1ab8fe8b9c5162dac_Frame%201261161776.webp": "img/6a2818b1ab8fe8b9c5162dac_Frame-1261161776.webp", "6a2818b1bc9573c46964d19b_Frame%201261161775.webp": "img/6a2818b1bc9573c46964d19b_Frame-1261161775.webp", "6a2818b1ceca839e6e80d032_Frame%201261161783.webp": "img/6a2818b1ceca839e6e80d032_Frame-1261161783.webp", "6a2818b1e1b45bb992bdb4eb_Frame%201261161773.webp": "img/6a2818b1e1b45bb992bdb4eb_Frame-1261161773.webp", "6a2818b1fad8941e39a9af10_Frame%201261161781.webp": "img/6a2818b1fad8941e39a9af10_Frame-1261161781.webp", "6a28e9711abd50da5dabc294_Layer_1.svg": "img/6a28e9711abd50da5dabc294_Layer_1.png", "6a32be2f47de1b20d0290ef8_Frame%201261161796.webp": "img/6a32be2f47de1b20d0290ef8_Frame-1261161796.webp", "6a32be2f5dd3d9ec1f8ca2ea_Frame%201261161776.webp": "img/6a32be2f5dd3d9ec1f8ca2ea_Frame-1261161776.webp", "6a32be2fa5c48692833b75c8_Frame%201261161789.webp": "img/6a32be2fa5c48692833b75c8_Frame-1261161789.webp", "6a32be2fb1a3bd7e2c4888c7_Frame%201261161787.webp": "img/6a32be2fb1a3bd7e2c4888c7_Frame-1261161787.webp", "6a32be2fca7d68640edf73b6_Frame%201261161791.webp": "img/6a32be2fca7d68640edf73b6_Frame-1261161791.webp", "6a736f084c6e697e3c5f9013_Frame%20123.webp": "img/6a736f084c6e697e3c5f9013_Frame-123.webp", "6a743752a39fcd4ef14c4f30_Frame%20123.webp": "img/6a743752a39fcd4ef14c4f30_Frame-123.webp", "6a74378bd98f53bd0e5f3fd1_Frame%20125.webp": "img/6a74378bd98f53bd0e5f3fd1_Frame-125.webp", "6a743803fe68d7affebcd3e7_Column-1.webp": "img/6a743803fe68d7affebcd3e7_Column-1.webp", "6a8473152c6bd73dd3488fe2_televox.webp": "img/6a8473152c6bd73dd3488fe2_televox.webp", "6a8473b1c95c7cc0934ebb8a_televox%20bg.avif": "img/6a8473b1c95c7cc0934ebb8a_televox-bg.webp", "6a8473f2d23b6e8a8a018134_equitas.webp": "img/6a8473f2d23b6e8a8a018134_equitas.webp", "6a84745e64242ab9c8e7ec28_crompton.webp": "img/6a84745e64242ab9c8e7ec28_crompton.webp", "6a8474dd89f91b72c2b1c46b_crompton%20bg.avif": "img/6a8474dd89f91b72c2b1c46b_crompton-bg.webp", "6a8475b3464610eacd07892c_matrimony.webp": "img/6a8475b3464610eacd07892c_matrimony.webp", "6a8475f65bc08a2b04c88448_metrimonu%20bg.avif": "img/6a8475f65bc08a2b04c88448_metrimonu-bg.webp", "6ab61bc3ae02f300d8e124f5_65dd1c5d64a95ac455fc7c40f3bc0f66_fibe%20logo%20_website.jpg": "img/6ab61bc3ae02f300d8e124f5_65dd1c5d64a95ac455fc7c40f3bc0f66_fibe-logo-_website.jpg"};</script>
+<script src="script.js"></script>
+</body>
+</html>
